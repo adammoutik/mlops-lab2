@@ -5,8 +5,8 @@ stages:
     deps:
     - path: src/generate_data.py
       hash: md5
-      md5: 7d5af011238b8a31442560631fa8b489
-      size: 5564
+      md5: 2fa47eb59a193abd8b2c89952807be95
+      size: 5626
     outs:
     - path: data/raw.csv
       hash: md5
